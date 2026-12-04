@@ -1,38 +1,37 @@
-<!-- Dino -->
-<section>
-  <div align="center">
-    <img src="https://github.com/freekmurze/freekmurze/blob/master/dino.gif">
-  </div>
-</section>
-<!-- Dino -->
+<!-- ==================== DINO ANIMATION ==================== -->
 
-<!-- Visitor Count -->
 <div align="center">
-  <p align="center"><img align="center" src="https://visit-count-gen.cinquanito.cloud/visit-count/generate/rainxh11.png?user=rainxh11" /></p> 
-<br>
+  <img src="https://github.com/freekmurze/freekmurze/blob/master/dino.gif" alt="Chrome Dino animation" />
 </div>
 
-Interested in how it was made? Check out this repository:
-[VisitCountImageGenerator](https://github.com/rainxh11/VisitCountImageGenerator)
+<!-- ==================== VISITOR COUNTER ==================== -->
 
+<div align="center">
+  <img src="https://visit-count-gen.cinquanito.cloud/visit-count/generate/rainxh11.png?user=rainxh11" alt="Profile visitor count" />
+</div>
 
-<!-- Visitor Count -->
+Curious how the counter works? See [VisitCountImageGenerator](https://github.com/rainxh11/VisitCountImageGenerator).
 
-<!-- START Contribution Graph SECTION -->
+<!-- ==================== CONTRIBUTION GRAPH ==================== -->
+
+<h2 align="center">Contribution Graph</h2>
+
 <p align="center">
- <h2 align="center">Contribution Graph</h2>
-	
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rainxh11&theme=monokai" align="center" />
+  <img src="https://gh-report.cinquanito.cloud/report.png" alt="Ahmed Chakhoum’s GitHub contribution graph, stats, and 12 most used languages" />
 </p>
-	
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=rainxh11&show_icons=true&theme=cobalt)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=rainxh11&layout=compact&theme=dark_github&hide=html,css,c++,cmake,sass,scss,less,shell)
-## 📫 How to reach me:
-[<img align="left" alt="codeSTACKr | LinkedIn" width="30px" src="https://raw.githubusercontent.com/rainxh11/rainxh11/master/assets/linkedin.png" />][linkedin]
+<p align="center">
+  <sub>Like this report? <a href="https://github.com/rainxh11/github-report-image">Set up your own</a> and add it to your GitHub profile.</sub>
+</p>
 
-[<img align="left" alt="codeSTACKr | Gmail" width="30px" src="https://raw.githubusercontent.com/rainxh11/rainxh11/master/assets/gmail.png" />][gmail]
+<!-- ==================== CONTACT ==================== -->
+
+## 📫 How to reach me
+
+[<img align="left" alt="LinkedIn" width="30" src="https://raw.githubusercontent.com/rainxh11/rainxh11/master/assets/linkedin.png" />][linkedin]
+[<img align="left" alt="Email" width="30" src="https://raw.githubusercontent.com/rainxh11/rainxh11/master/assets/gmail.png" />][gmail]
+
+<!-- ==================== LINK REFERENCES ==================== -->
 
 [linkedin]: https://www.linkedin.com/in/ahmed-chakhoum-4a4821123
 [gmail]: mailto:rainxh11@gmail.com
