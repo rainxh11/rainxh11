@@ -17,7 +17,7 @@ Curious how the counter works? See [VisitCountImageGenerator](https://github.com
 <h2 align="center">Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://gh-report.cinquanito.cloud/report.png" alt="Ahmed Chakhoum’s GitHub contribution graph, stats, and 12 most used languages" />
+  <img src="https://gh-report.cinquanito.cloud/report.png?random_id=64654" alt="Ahmed Chakhoum’s GitHub contribution graph, stats, and 12 most used languages" />
 </p>
 
 <p align="center">
