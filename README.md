@@ -1,7 +1,7 @@
 <!-- ==================== DINO ANIMATION ==================== -->
 
 <div align="center">
-  <img src="https://i.imgur.com/l1nV9o7.gif" alt="Tokenmaxxer Dino animation" />
+  <img src="https://raw.githubusercontent.com/rainxh11/tokenmaxxer-dino/master/tokenmaxxer-dino.gif" alt="Tokenmaxxer Dino animation" />
 </div>
 
 <!-- ==================== VISITOR COUNTER ==================== -->
